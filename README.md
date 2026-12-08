@@ -1,6 +1,6 @@
 # Machine Learning-Based Agile Effort Estimation on the TAWOS Dataset
 
-A Comparative and Cross-Project Analysis Using the TAWOS Story-Point Dataset (MSc Data Science and Analytics dissertation artefact).
+A Comparative and Cross-Project Analysis Using the TAWOS Story-Point Dataset (MSc Advanced Software Engineering dissertation artefact, Coventry University).
 
 This repository contains a reproducible, leakage-free machine learning pipeline that predicts the story-point effort of agile software issues. Five regression models are compared against simple baselines under three generalisation regimes, and feature importance and SHAP analysis are used to explain which issue attributes drive the predictions.
 
@@ -130,4 +130,4 @@ If you use the dataset, please cite the original authors.
 
 ## Acknowledgements
 
-This project was completed as part of the MSc Data Science and Analytics at Brunel University London, under the supervision of Dr XiaoHui Liu.
+This project was completed as part of the MSc Advanced Software Engineering at Coventry University, under the supervision of Dr Hany Atlam.
